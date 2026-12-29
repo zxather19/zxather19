@@ -18,6 +18,7 @@
 | --- | --- |
 | [**Lock-In**](https://github.com/zxather19/Lock-In) | Native Swift macOS menu bar app — "Focus Modes on steroids." A mode launches your apps, closes distractions, opens URLs, starts a timer and runs on a schedule or global shortcut. |
 | [**video-dna**](https://github.com/zxather19/video-dna) | CLI that watches and measures any video's editing DNA: cuts/min, shot lengths, narration pace, LUFS loudness, palette, word-timestamped transcript and contact sheets — plus a compare mode that grades your edit against a reference. |
+| [**ShortForge**](https://github.com/zxather19/ShortForge) | Zack D Films-style 3D explainer shorts with no API: deterministic Three.js clay scenes rendered frame by frame in headless Chrome, word-timed captions, FFmpeg encode. Includes the finished brain-freeze and gum shorts as examples. |
 | [**self-driving-car**](https://github.com/zxather19/self-driving-car) | Behavioral-cloning CNN (NVIDIA end-to-end architecture) that learned to steer by copying a human driver and completes full autonomous laps in the Udacity simulator. Every failure was diagnosed from data: label-shift probing, correlation checkpointing, pavement-specific steering gain. |
 | [**faceswapaiprompt**](https://github.com/zxather19/faceswapaiprompt) | React + Vite app that uses Claude to generate optimized prompts for face-swapped portraits from reference photos. |
 
